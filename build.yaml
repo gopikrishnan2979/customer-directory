@@ -1,0 +1,8 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # Turns a wrong JSON shape into an Exception that the repository can map.
+          checked: true
+          explicit_to_json: true
